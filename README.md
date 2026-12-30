@@ -19,7 +19,7 @@ I built the first one for my own GTI, exactly how I wanted it, and I'm still fin
 
 *Ghostwerks*
 
-[Order](#order) · [Make it yours](#make-it-yours) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+[Website](https://notactuallyblue.github.io/Phantom/) · [Order](#order) · [Make it yours](#make-it-yours) · [On the road](#on-the-road) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
 
 <p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temp and ignition beside it"></p>
 <p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
@@ -59,7 +59,7 @@ Free for Android. It records your logs and sets up your Phantom.
 * Logs the engine and DSG together into CSV files in the same layout as Simos.app logs.
 * Checks every pull: knock, boost against target, fuel pressure, lambda, intake air and wheelspin.
 * Graphs, compare, a road dyno and your route on a map, right on the phone.
-* Reads fault codes.
+* Reads and clears ECU and DSG fault codes.
 * Changes your Phantom's theme, layout and settings, and installs its updates.
 
 PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](../../releases) before the first units ship.
@@ -93,7 +93,8 @@ PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](.
 ## Order
 
 **$229**, or **$159 early adopter** for a limited number of units, with free shipping. In the box: the Phantom with its OBD cable
-attached. PhantomLOG is a free download.
+attached. Bring your own mount—the back uses a standard MagSafe-style magnetic ring, and we can share a link to a simple one in Discord.
+PhantomLOG is a free download.
 
 Orders and support are in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). Ships to the continental US and Canada.
 
