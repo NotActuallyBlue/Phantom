@@ -7,18 +7,38 @@
 
 # Phantom
 
-**Boost, knock and temps where you can see them. Every pull logged.** A 4.3-inch touchscreen with one cable to the OBD port and a free
-app on your phone, for VW and Audi Simos cars. No pillar pod, no boost tap, no laptop. Plug it in and it finds your ECU and DSG by itself.
-Built by Ghostwerks.
+**Your car. Your gauges. Your numbers.**
 
-[Order](#order) · [What it does](#what-it-does) · [Themes](#themes) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+Phantom puts what your ECU and DSG are doing right in front of you, looking the way you want it to. Pick your gauges, your colors, even
+your own picture behind them. Go make a pull, see the numbers, then go beat them.
+
+A 4.3-inch touchscreen, one cable to the OBD port and a free app on your phone, for VW and Audi Simos cars. Plug it in and it finds your
+ECU and DSG by itself.
+
+I built the first one for my own GTI, exactly how I wanted it, and I'm still fine-tuning it. Now make yours.
+
+*Ghostwerks*
+
+[Order](#order) · [Make it yours](#make-it-yours) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
 
 <p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temp and ignition beside it"></p>
 <p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
 
-## What it does
+## Make it yours
 
-* **Run the gauges you care about.** Swipe between a full cluster, one huge number, four or six. Boost, oil temp, IAT, knock and more.
+Swipe between a full cluster, one huge number, four or six, and put the gauges you care about on each: boost, oil temp, IAT, knock and more.
+
+Six for night, five for day, and it can swap on its own. Or make your own in PhantomLOG with your colors and your own picture behind the
+gauges.
+
+<p align="center"><img src="img/themes.png" width="820" alt="The eleven built-in themes"></p>
+
+Change the needle, the dial scale, the number font and the cards to match your interior.
+
+<p align="center"><img src="img/styles.png" width="820" alt="Three cluster styles and the card layout"></p>
+
+## On the road
+
 * **Stock or tuned, it sorts itself out.** It reads your ECU and DSG and picks the values to match: HSL when your tune has it, Mode 22
   otherwise. No lists to load.
 * **It yells before you have to look.** Set your own limits. Knock, coolant and oil warn even when they aren't on the screen.
@@ -29,17 +49,6 @@ Built by Ghostwerks.
 * **One tap to log**, and a summary of the drive's peaks when you shut the car off.
 
 <p align="center"><img src="img/screens.png" width="820" alt="After a pull, the drive summary with the car off, and the flashing screen"></p>
-
-## Themes
-
-Six for night, five for day, and it can swap on its own. Or make your own in PhantomLOG with your colors and your own picture behind the
-gauges.
-
-<p align="center"><img src="img/themes.png" width="820" alt="The eleven built-in themes"></p>
-
-Change the needle, the dial scale, the number font and the cards to match your interior.
-
-<p align="center"><img src="img/styles.png" width="820" alt="Three cluster styles and the card layout"></p>
 
 ## PhantomLOG, the app
 
