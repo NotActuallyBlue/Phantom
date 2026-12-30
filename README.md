@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# Phantom OBDII
+# Phantom
 
 **Live gauges and data logging for VW and Audi Simos cars.** A 4.3 inch touch screen on your windshield, one cable to the OBD port, and the free
 PhantomLOG app on your phone. Plug it in: it finds your ECU by itself. Made by Ghostwerks.
