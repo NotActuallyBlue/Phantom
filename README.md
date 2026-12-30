@@ -7,8 +7,8 @@
 
 # Phantom
 
-**Boost, knock and temps where you can see them. Every pull logged.** A 4.3 inch touch screen with one cable to the OBD port and a free
-app on your phone, for VW and Audi Simos cars. No pillar pod, no boost tap, no laptop. Plug it in and it finds your ECU by itself.
+**Boost, knock and temps where you can see them. Every pull logged.** A 4.3-inch touchscreen with one cable to the OBD port and a free
+app on your phone, for VW and Audi Simos cars. No pillar pod, no boost tap, no laptop. Plug it in and it finds your ECU and DSG by itself.
 Built by Ghostwerks.
 
 [Order](#order) · [What it does](#what-it-does) · [Themes](#themes) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
@@ -45,6 +45,8 @@ Change the needle, the dial scale, the number font and the cards to match your i
 
 Free for Android. It records your logs and sets up your Phantom.
 
+<p align="center"><img src="img/app.png" width="820" alt="PhantomLOG: the car screen, a pull, fault codes and the theme maker"></p>
+
 * Logs the engine and DSG together into CSV files in the same layout as Simos.app logs.
 * Checks every pull: knock, boost against target, fuel pressure, lambda, intake air and wheelspin.
 * Graphs, compare, a road dyno and your route on a map, right on the phone.
@@ -80,6 +82,9 @@ PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](.
   responsible for following your local law.
 
 ## Order
+
+**$229**, or **$159 early adopter** for a limited number of units, with free shipping. In the box: the Phantom with its OBD cable
+attached. PhantomLOG is a free download.
 
 Orders and support are in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). Ships to the continental US and Canada.
 
