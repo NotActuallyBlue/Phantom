@@ -1,0 +1,80 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/ghostwerks_lockup_dark_bg.png">
+    <img src="img/ghostwerks_lockup_light_bg.png" width="320" alt="Ghostwerks">
+  </picture>
+</p>
+
+# Phantom OBDII
+
+**Live gauges and data logging for the Mk7 GTI.** A 4.3 inch touch screen on your windshield, one cable to the OBD port, and the free
+PhantomLOG app on your phone. Plug it in: it finds your ECU by itself. Made by Ghostwerks.
+
+[Order](#order) · [What it does](#what-it-does) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+
+<p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temperature and ignition beside it"></p>
+<p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
+
+## What it does
+
+* **Gauges your way.** Swipe between a large dial cluster, one big value, four or six. Pick what each gauge shows, with built-in day and
+  night themes, or your own colors and picture.
+* **Finds your car by itself.** It reads what the ECU and DSG are and picks the values to match: HSL when your tune has it, Mode 22
+  otherwise. Stock or tuned.
+* **Warnings you can't miss.** Set your own limits. Knock, coolant and oil warn even when they aren't on the screen.
+* **Made for driving.** Shift lights, a lower redline while the oil is cold, a target mark on boost, and a ghost mode that keeps the
+  screen dark until you need it. Touch locks while the car moves, except Record and Stop.
+* **Record from the screen.** Start and stop a log in PhantomLOG with one tap.
+* **Your drive at a glance.** With the car off, it shows the drive's highest values.
+* **Works with Simos.app** for logging and flashing.
+* **Updates from your phone**, through PhantomLOG.
+
+## PhantomLOG, the app
+
+Free for Android. It records your logs and sets up your Phantom.
+
+* Logs the engine and DSG together into CSV files in the same layout as Simos.app logs.
+* Checks every pull: knock, boost against target, fuel pressure, lambda, intake air and wheelspin.
+* Graphs, compare, a road dyno and your route on a map, right on the phone.
+* Reads fault codes.
+* Changes your Phantom's theme, layout and settings, and installs its updates.
+
+PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](../../releases) before the first units ship.
+
+## What you need
+
+* A **Volkswagen Golf GTI Mk7**.
+* An **Android phone**, Android 8 or newer, 64-bit. No iPhone app yet.
+
+## Setup
+
+1. Plug the cable into the OBD port, under the dash to the left of the steering column.
+2. Mount the screen where it doesn't block your view or an airbag, and tuck the cable away from the pedals. Keep it off the windshield
+   pillar's airbag.
+3. Turn the ignition on. The first time, give it a moment to find your car.
+4. Install PhantomLOG, open it and connect. If the screen isn't accepting connections, tap it.
+
+## Good to know
+
+* **Flashing:** keep a battery charger on the car, ignition on and engine off, and leave the unit alone until the flash is done.
+  Flashing is at your own risk.
+* **Bluetooth has no password.** The unit accepts new connections only for a short time after it starts or you tap it.
+* **One app at a time.** While PhantomLOG is connected, Simos.app can't connect.
+* **It sleeps** a few minutes after the car does.
+* **Don't open or rewire it.** Damage from rewiring isn't covered.
+* **Safety.** Set it up while parked, keep your eyes on the road, and trust your car's own warning lights first.
+* Modifying a vehicle's emissions equipment or emissions-related software can be illegal for road use where you live. You are
+  responsible for following your local law.
+
+## Order
+
+Orders and support are in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). Ships to the continental US and Canada.
+
+## Legal
+
+Volkswagen, Audi, Golf, GTI, Android, Bluetooth and the other names used here belong to their owners. Phantom isn't affiliated with or
+endorsed by them. Simos.app is a separate product by its own developer; Phantom works alongside it and is not made, sponsored, endorsed
+or supported by that developer.
+
+Phantom and PhantomLOG are all rights reserved (`LICENSE`). What others made is listed with its licenses in
+[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and inside the unit and the app.
