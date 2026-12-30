@@ -93,8 +93,8 @@ PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](.
 ## Order
 
 **$229**, or **$159 early adopter** for a limited number of units, with free shipping. In the box: the Phantom with its OBD cable
-attached. Bring your own mount—the back uses a standard MagSafe-style magnetic ring, and we can share a link to a simple one in Discord.
-PhantomLOG is a free download.
+attached. Bring your own mount—the back uses a standard MagSafe-style magnetic ring, so any MagSafe car mount works
+([here's the simple one I use](https://www.amazon.com/dp/B0GHY6D5B2), not affiliated). PhantomLOG is a free download.
 
 Orders and support are in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). Ships to the continental US and Canada.
 
