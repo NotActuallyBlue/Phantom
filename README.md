@@ -19,7 +19,7 @@ I built the first one for my own GTI, exactly how I wanted it, and I'm still fin
 
 *Ghostwerks*
 
-[Website](https://notactuallyblue.github.io/Phantom/) · [Order](#order) · [Make it yours](#make-it-yours) · [On the road](#on-the-road) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+[Website](https://notactuallyblue.github.io/phantom/) · [Order](#order) · [Make it yours](#make-it-yours) · [On the road](#on-the-road) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
 
 <p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temp and ignition beside it"></p>
 <p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
