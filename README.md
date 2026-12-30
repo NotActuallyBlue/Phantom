@@ -7,27 +7,39 @@
 
 # Phantom
 
-**Live gauges and data logging for VW and Audi Simos cars.** A 4.3 inch touch screen on your windshield, one cable to the OBD port, and the free
-PhantomLOG app on your phone. Plug it in: it finds your ECU by itself. Made by Ghostwerks.
+**Boost, knock and temps where you can see them. Every pull logged.** A 4.3 inch touch screen with one cable to the OBD port and a free
+app on your phone, for VW and Audi Simos cars. No pillar pod, no boost tap, no laptop. Plug it in and it finds your ECU by itself.
+Built by Ghostwerks.
 
-[Order](#order) · [What it does](#what-it-does) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+[Order](#order) · [What it does](#what-it-does) · [Themes](#themes) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
 
-<p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temperature and ignition beside it"></p>
+<p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temp and ignition beside it"></p>
 <p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
 
 ## What it does
 
-* **Gauges your way.** Swipe between a large dial cluster, one big value, four or six. Pick what each gauge shows, with built-in day and
-  night themes, or your own colors and picture.
-* **Finds your car by itself.** It reads what the ECU and DSG are and picks the values to match: HSL when your tune has it, Mode 22
-  otherwise. Stock or tuned.
-* **Warnings you can't miss.** Set your own limits. Knock, coolant and oil warn even when they aren't on the screen.
-* **Made for driving.** Shift lights, a lower redline while the oil is cold, a target mark on boost, and a ghost mode that keeps the
-  screen dark until you need it. Touch locks while the car moves, except Record and Stop.
-* **Record from the screen.** Start and stop a log in PhantomLOG with one tap.
-* **Your drive at a glance.** With the car off, it shows the drive's highest values.
-* **Works with Simos.app** for logging and flashing.
-* **Updates from your phone**, through PhantomLOG.
+* **Run the gauges you care about.** Swipe between a full cluster, one huge number, four or six. Boost, oil temp, IAT, knock and more.
+* **Stock or tuned, it sorts itself out.** It reads your ECU and DSG and picks the values to match: HSL when your tune has it, Mode 22
+  otherwise. No lists to load.
+* **It yells before you have to look.** Set your own limits. Knock, coolant and oil warn even when they aren't on the screen.
+* **Built for pulls.** Shift lights, a boost target mark, a lower redline while the oil is cold, and a readout after a recorded pull:
+  wheel horsepower estimate, peak boost, knock and IAT rise.
+* **Stays out of your way.** Touch locks while the car moves, except Record and Stop. Ghost mode keeps the screen dark until it matters.
+* **Flash with it on.** Works with Simos.app for logging and flashing, and shows you where the flash is.
+* **One tap to log**, and a summary of the drive's peaks when you shut the car off.
+
+<p align="center"><img src="img/screens.png" width="820" alt="After a pull, the drive summary with the car off, and the flashing screen"></p>
+
+## Themes
+
+Six for night, five for day, and it can swap on its own. Or make your own in PhantomLOG with your colors and your own picture behind the
+gauges.
+
+<p align="center"><img src="img/themes.png" width="820" alt="The eleven built-in themes"></p>
+
+Change the needle, the dial scale, the number font and the cards to match your interior.
+
+<p align="center"><img src="img/styles.png" width="820" alt="Three cluster styles and the card layout"></p>
 
 ## PhantomLOG, the app
 
