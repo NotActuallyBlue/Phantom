@@ -7,7 +7,7 @@
 
 # Phantom OBDII
 
-**Live gauges and data logging for the Mk7 GTI.** A 4.3 inch touch screen on your windshield, one cable to the OBD port, and the free
+**Live gauges and data logging for VW and Audi Simos cars.** A 4.3 inch touch screen on your windshield, one cable to the OBD port, and the free
 PhantomLOG app on your phone. Plug it in: it finds your ECU by itself. Made by Ghostwerks.
 
 [Order](#order) · [What it does](#what-it-does) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
@@ -43,7 +43,8 @@ PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](.
 
 ## What you need
 
-* A **Volkswagen Golf GTI Mk7**.
+* A **VW or Audi with a Simos 18 ECU** (18.1, 18.6, 18.10): Mk7 and 7.5 GTI and Golf R, GLI, Audi A3 and S3 and their relatives.
+  **Mk8 (Simos 19)** reads over Mode 22. Other cars may show only the basic OBD2 readings.
 * An **Android phone**, Android 8 or newer, 64-bit. No iPhone app yet.
 
 ## Setup
