@@ -7,102 +7,110 @@
 
 # Phantom
 
-**Your car. Your gauges. Your numbers.**
+**Your car. Your gauges. Your data.**
 
-Phantom puts what your ECU and DSG are doing right in front of you, looking the way you want it to. Pick your gauges, your colors, even
-your own picture behind them. Go make a pull, see the numbers, then go beat them.
+Phantom is a 4.3-inch touchscreen display that plugs straight into your OBD port, paired with the free **PhantomLOG** Android app.
+Plug it in and it identifies your ECU and DSG automatically. Make a pull, read your data, then go beat it.
 
-A 4.3-inch touchscreen, one cable to the OBD port and a free app on your phone, for VW and Audi Simos cars. Plug it in and it finds your
-ECU and DSG by itself.
-
-I built the first one for my own GTI, exactly how I wanted it, and I'm still fine-tuning it. Now make yours.
+Purpose-built for drivers who want clean gauges and real data—not a cluttered pod or a monthly subscription. Assembled by hand in the US.
 
 *Ghostwerks*
 
-[Website](https://notactuallyblue.github.io/phantom/) · [Order](#order) · [Make it yours](#make-it-yours) · [On the road](#on-the-road) · [PhantomLOG](#phantomlog-the-app) · [What you need](#what-you-need) · [Setup](#setup) · [Good to know](#good-to-know)
+[Website](https://notactuallyblue.github.io/phantom/) · [Order](#order) · [Make it yours](#make-it-yours) · [On the road](#on-the-road) · [PhantomLOG](#phantomlog) · [Requirements](#system-requirements) · [Quick Start](#quick-start) · [Important Notes](#important-notes)
 
 <p align="center"><img src="img/cluster.png" width="600" alt="Phantom's Cluster layout: a boost dial with oil temp and ignition beside it"></p>
 <p align="center"><img src="img/focus.png" width="266" alt="Focus layout"> <img src="img/quad.png" width="266" alt="Quad layout"> <img src="img/six.png" width="266" alt="Grid layout"></p>
 
 ## Make it yours
 
-Swipe between a full cluster, one huge number, four or six, and put the gauges you care about on each: boost, oil temp, IAT, knock and more.
+Swipe between four dedicated layouts—**Cluster**, **Focus**, **Quad**, and **Grid**—and configure each with the channels that matter:
+boost, oil temperature, IAT, knock, and more.
 
-Six for night, five for day, and it can swap on its own. Or make your own in PhantomLOG with your colors and your own picture behind the
-gauges.
+Choose from eleven built-in themes (six night, five day, with automatic day/night switching) or design a custom theme in PhantomLOG
+with your own colors and background image.
 
 <p align="center"><img src="img/themes.png" width="820" alt="The eleven built-in themes"></p>
 
-Change the needle, the dial scale, the number font and the cards to match your interior.
+Customize needle styles, dial scales, number fonts, and card borders to match your interior.
 
 <p align="center"><img src="img/styles.png" width="820" alt="Three cluster styles and the card layout"></p>
 
 ## On the road
 
-* **Stock or tuned, it sorts itself out.** It reads your ECU and DSG and picks the values to match: HSL when your tune has it, Mode 22
-  otherwise. No lists to load.
-* **It yells before you have to look.** Set your own limits. Knock, coolant and oil warn even when they aren't on the screen.
-* **Built for pulls.** Shift lights, a boost target mark, a lower redline while the oil is cold, and a readout after a recorded pull:
-  wheel horsepower estimate, peak boost, knock and IAT rise.
-* **Stays out of your way.** Touch locks while the car moves, except Record and Stop. Ghost mode keeps the screen dark until it matters.
-* **Flash with it on.** Works with Simos.app for logging and flashing, and shows you where the flash is.
-* **One tap to log**, and a summary of the drive's peaks when you shut the car off.
+* **Automatic ECU & DSG detection.** Stock or tuned, Phantom identifies your ECU and DSG automatically and selects the matching PID list:
+  HSL when your tune supports it, Mode 22 otherwise. No configuration files to load.
+* **Off-screen limit alerts.** Configure custom warning thresholds directly on screen. Knock, coolant, and oil alerts surface in a top
+  banner even when those gauges are not on the active page.
+* **Pull-ready telemetry.** Shift lights, boost target indicator, cold-oil redline protection, and a post-pull summary card displaying
+  road-dyno whp, peak boost, knock, and IAT rise.
+* **Drive-safe touch lock & Ghost Mode.** Touch input locks automatically while moving (keeping Record and Stop active). Ghost Mode keeps
+  the display dark until a warning, high rpm, or a tap wakes it.
+* **Simos.app pass-through & flash status.** Compatible with Simos.app for logging and flashing, switching automatically to a live
+  flash-status screen while a tune writes.
+* **One-tap session logging.** With PhantomLOG running, start and stop logging directly from the touchscreen and review peak drive values
+  automatically at shutdown.
 
 <p align="center"><img src="img/screens.png" width="820" alt="After a pull, the drive summary with the car off, and the flashing screen"></p>
 
-## PhantomLOG, the app
+## PhantomLOG
 
-Free for Android. It records your logs and sets up your Phantom.
+Free companion app for Android. No account or subscription required.
 
 <p align="center"><img src="img/app.png" width="820" alt="PhantomLOG: the car screen, a pull, fault codes and the theme maker"></p>
 
-* Logs the engine and DSG together into CSV files in the same layout as Simos.app logs.
-* Checks every pull: knock, boost against target, fuel pressure, lambda, intake air and wheelspin.
-* Graphs, compare, a road dyno and your route on a map, right on the phone.
-* Reads and clears ECU and DSG fault codes.
-* Changes your Phantom's theme, layout and settings, and installs its updates.
+* Logs ECU and DSG data together into standard Simos.app-compatible CSV files.
+* Analyzes every pull automatically for knock, boost against target, fuel pressure, lambda, IAT, and wheelspin.
+* Built-in graphing, log comparison, road dyno, and GPS route map directly on your phone.
+* Reads and clears active, stored, and pending ECU and DSG fault codes.
+* Customizes Phantom themes, layouts, and limits, and installs firmware updates over Bluetooth.
 
-PhantomLOG never tunes or flashes your car. The **.apk** will be on [Releases](../../releases) before the first units ship.
+PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. The Android **.apk** will be published on
+[Releases](../../releases) ahead of initial hardware shipments.
 
-## What you need
+## System requirements
 
-* A **VW or Audi with a Simos 18 ECU** (18.1, 18.6, 18.10): Mk7 and 7.5 GTI and Golf R, GLI, Audi A3 and S3 and their relatives.
-  **Mk8 (Simos 19)** reads over Mode 22. Other cars may show only the basic OBD2 readings.
-* An **Android phone**, Android 8 or newer, 64-bit. No iPhone app yet.
+* **Simos 18 vehicles (full HSL & Mode 22):** Mk7 and Mk7.5 GTI, Golf R, GLI, Audi A3 and S3, and Simos 18.1 / 18.6 / 18.10 platforms.
+  **Mk8 (Simos 19)** is supported over Mode 22. Non-Simos vehicles may display standard OBD2 parameters only.
+* **Companion phone:** Android 8 or newer (64-bit). iOS is not supported yet.
+* **Mounting:** Integrated rear magnetic ring fits standard MagSafe car mounts (mount sold separately;
+  [recommended mount](https://www.amazon.com/dp/B0GHY6D5B2), not affiliated).
 
-## Setup
+## Quick start
 
-1. Plug the cable into the OBD port, under the dash to the left of the steering column.
-2. Mount the screen where it doesn't block your view or an airbag, and tuck the cable away from the pedals. Keep it off the windshield
-   pillar's airbag.
-3. Turn the ignition on. The first time, give it a moment to find your car.
-4. Install PhantomLOG, open it and connect. If the screen isn't accepting connections, tap it.
+1. Plug the OBD cable into the diagnostic port under the dash to the left of the steering column.
+2. Mount the display clear of your sightline and airbags (keep clear of the A-pillar airbag) and route the cable away from the pedals.
+3. Switch the ignition on. On first startup, allow a moment for automatic ECU and DSG detection.
+4. Open PhantomLOG on your Android phone and connect. If the unit is not accepting connections, tap the screen.
 
-## Good to know
+## Important notes
 
-* **Flashing:** keep a battery charger on the car, ignition on and engine off, and leave the unit alone until the flash is done.
-  Flashing is at your own risk.
-* **Bluetooth has no password.** The unit accepts new connections only for a short time after it starts or you tap it.
-* **One app at a time.** While PhantomLOG is connected, Simos.app can't connect.
-* **It sleeps** a few minutes after the car does.
-* **Don't open or rewire it.** Damage from rewiring isn't covered.
-* **Safety.** Set it up while parked, keep your eyes on the road, and trust your car's own warning lights first.
-* Modifying a vehicle's emissions equipment or emissions-related software can be illegal for road use where you live. You are
-  responsible for following your local law.
+* **Flashing precautions:** Connect a battery charger, keep ignition ON (engine OFF), and leave the unit undisturbed until flashing
+  completes. Flashing is at your own risk.
+* **Bluetooth pairing:** No PIN required. The unit accepts new connections briefly after startup or a screen tap.
+* **Single Bluetooth host:** Close PhantomLOG before connecting Simos.app.
+* **Automatic sleep:** Enters low-power sleep a few minutes after vehicle shutdown.
+* **Enclosure integrity:** Do not open or rewire the unit; electrical damage from modification is not covered.
+* **Safety:** Configure while parked, keep your eyes on the road, and always rely on factory warning indicators first.
+* **Emissions compliance:** Modifying emissions equipment or software may be illegal for road use in your jurisdiction. Compliance with
+  local law is your responsibility.
 
 ## Order
 
-**$229**, or **$159 early adopter** for a limited number of units, with free shipping. In the box: the Phantom with its OBD cable
-attached. Bring your own mount—the back uses a standard MagSafe-style magnetic ring, so any MagSafe car mount works
-([here's the simple one I use](https://www.amazon.com/dp/B0GHY6D5B2), not affiliated). PhantomLOG is a free download.
+**$159 Early Adopter** *(limited initial run; standard MSRP **$229**)* with free shipping across the continental US and Canada.
 
-Orders and support are in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). Ships to the continental US and Canada.
+* **In the box:** Phantom display unit with integrated OBD cable. PhantomLOG is a free download.
+* **Fulfillment:** Assembled to order; typical lead time is 3–4 business days before dispatch.
+* **Support & replacement:** All sales are final. If you experience a hardware issue, open a support ticket in Discord—we will repair or
+  replace your unit.
+
+Order directly via the [Ghostwerks website](https://notactuallyblue.github.io/phantom/#order) or open a private ticket in the
+[Ghostwerks Discord](https://discord.gg/29geAu5vHn).
 
 ## Legal
 
-Volkswagen, Audi, Golf, GTI, Android, Bluetooth and the other names used here belong to their owners. Phantom isn't affiliated with or
-endorsed by them. Simos.app is a separate product by its own developer; Phantom works alongside it and is not made, sponsored, endorsed
-or supported by that developer.
+Volkswagen, Audi, Golf, GTI, Android, Bluetooth, MagSafe, and other names used here belong to their owners. Phantom is not affiliated
+with or endorsed by them. Simos.app is a separate product by its own developer; Phantom works alongside it and is not made, sponsored,
+endorsed, or supported by that developer.
 
-Phantom and PhantomLOG are all rights reserved (`LICENSE`). What others made is listed with its licenses in
-[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and inside the unit and the app.
+Phantom and PhantomLOG are all rights reserved (`LICENSE`). Third-party components and licenses are listed in
+[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), as well as inside the unit and app.
