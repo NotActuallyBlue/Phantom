@@ -47,8 +47,8 @@ Customize needle styles, dial scales, number fonts, and card borders to match yo
   the display dark until a warning, high rpm, or a tap wakes it.
 * **Simos.app pass-through & flash status.** Compatible with Simos.app for logging and flashing, switching automatically to a live
   flash-status screen while a tune writes.
-* **One-tap session logging.** With PhantomLOG running, start and stop logging directly from the touchscreen and review peak drive values
-  automatically at shutdown.
+* **Flexible session logging.** Start and stop PhantomLOG from the touchscreen—or configure automatic connection (Android 12+) and
+  automatic pull or every-drive recording—and review peak drive values at shutdown.
 
 <p align="center"><img src="img/screens.png" width="820" alt="After a pull, the drive summary with the car off, and the flashing screen"></p>
 
@@ -59,21 +59,21 @@ Free companion app for Android. No account or subscription required.
 <p align="center"><img src="img/app.png" width="820" alt="PhantomLOG: the car screen, a pull, fault codes and the theme maker"></p>
 
 * Logs ECU and DSG data together into standard Simos.app-compatible CSV files.
-* Can connect by itself when you get in the car (Android 12 or newer, set up once in Settings).
-* Records when you press Record, saves each pull by itself, or logs every drive—your choice.
+* Connects automatically when you start the car (Android 12 or newer; one-time setup in Settings).
+* Flexible recording modes: log manually from Phantom or your phone, save every pull automatically, or record every drive.
 * Analyzes every pull automatically for knock, boost against target, fuel pressure, lambda, IAT, and wheelspin.
 * Built-in graphing, log comparison, road dyno, and GPS route map directly on your phone.
 * Reads and clears active, stored, and pending ECU and DSG fault codes.
-* Customizes Phantom themes, layouts, and limits, and installs firmware updates over Bluetooth.
+* Customizes Phantom themes, layouts, and limits, checks for app updates daily, and installs firmware updates over Bluetooth.
 
-PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. Download the Android **.apk** from
-[Releases](../../releases/latest).
+PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. Download the signed Android **.apk** from
+[Releases](../../releases/latest) *(PhantomLOG downloads `phantom.bin` firmware updates automatically—you only need the `.apk`)*.
 
 ## System requirements
 
 * **Simos 18 vehicles (full HSL & Mode 22):** Mk7 and Mk7.5 GTI, Golf R, GLI, Audi A3 and S3, and Simos 18.1 / 18.6 / 18.10 platforms.
   **Mk8 (Simos 19)** is supported over Mode 22. Non-Simos vehicles may display standard OBD2 parameters only.
-* **Companion phone:** Android 8 or newer (64-bit). iOS is not supported yet.
+* **Companion phone:** Android 8 or newer (64-bit); automatic connection requires Android 12 or newer. iOS is not supported yet.
 * **Mounting:** Integrated rear magnetic ring fits standard MagSafe car mounts (mount sold separately;
   [recommended mount](https://www.amazon.com/dp/B0GHY6D5B2), not affiliated).
 
