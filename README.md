@@ -59,13 +59,15 @@ Free companion app for Android. No account or subscription required.
 <p align="center"><img src="img/app.png" width="820" alt="PhantomLOG: the car screen, a pull, fault codes and the theme maker"></p>
 
 * Logs ECU and DSG data together into standard Simos.app-compatible CSV files.
+* Can connect by itself when you get in the car (Android 12 or newer, set up once in Settings).
+* Records when you press Record, saves each pull by itself, or logs every drive—your choice.
 * Analyzes every pull automatically for knock, boost against target, fuel pressure, lambda, IAT, and wheelspin.
 * Built-in graphing, log comparison, road dyno, and GPS route map directly on your phone.
 * Reads and clears active, stored, and pending ECU and DSG fault codes.
 * Customizes Phantom themes, layouts, and limits, and installs firmware updates over Bluetooth.
 
-PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. The Android **.apk** will be published on
-[Releases](../../releases) ahead of initial hardware shipments.
+PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. Download the Android **.apk** from
+[Releases](../../releases/latest).
 
 ## System requirements
 
