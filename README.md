@@ -26,10 +26,10 @@ Purpose-built for drivers who want clean gauges and real data—not a cluttered 
 Swipe between four dedicated layouts—**Cluster**, **Focus**, **Quad**, and **Grid**—and configure each with the channels that matter:
 boost, oil temperature, IAT, knock, and more.
 
-Choose from eleven built-in themes (six night, five day, with automatic day/night switching) or design a custom theme in PhantomLOG
+Choose from twelve built-in themes (seven night—led by the signature Ghostwerks palette—and five day, with automatic day/night switching) or design a custom theme in PhantomLOG
 with your own colors and background image.
 
-<p align="center"><img src="img/themes.png" width="820" alt="The eleven built-in themes"></p>
+<p align="center"><img src="img/themes.png" width="820" alt="The twelve built-in themes"></p>
 
 Customize needle styles, dial scales, number fonts, and card borders to match your interior.
 
