@@ -45,8 +45,8 @@ Customize needle styles, dial scales, number fonts, and card borders to match yo
   road-dyno whp, peak boost, knock, and IAT rise.
 * **Drive-safe touch lock & Ghost Mode.** Touch input locks automatically while moving (keeping Record and Stop active). Ghost Mode keeps
   the display dark until a warning, high rpm, or a tap wakes it.
-* **Simos.app pass-through & flash status.** Compatible with Simos.app for logging and flashing, switching automatically to a live
-  flash-status screen while a tune writes.
+* **Flash through it.** Connect Simos.app or Simos Tools and flash your tune through the same unit you log with. The screen switches to a
+  live flash status while it writes.
 * **Flexible session logging.** Start and stop PhantomLOG from the touchscreen—or configure automatic connection (Android 12+) and
   automatic pull or every-drive recording—and review peak drive values at shutdown.
 
@@ -86,9 +86,13 @@ PhantomLOG is for logging and diagnostics only—it never tunes or flashes your 
 
 ## Important notes
 
-* **Flashing precautions:** Connect a battery charger, keep ignition ON (engine OFF), and leave the unit undisturbed until flashing
-  completes. Flashing is at your own risk.
+* **Flashing:** Simos.app and Simos Tools do the flashing, and Phantom is the connection to your car. Connect a battery charger, keep the
+  ignition on with the engine off, and leave everything alone until it finishes. Flashing is at your own risk.
+* **Who to ask:** For help with Simos.app or Simos Tools, or with a tune, ask in that app's own Discord. For Phantom, its firmware, or
+  PhantomLOG, ask in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn).
 * **Bluetooth pairing:** No PIN required. The unit accepts new connections briefly after startup or a screen tap.
+* **Firmware updates come from PhantomLOG only.** Simos Tools may say your firmware is out of date and point you to v1.09. That
+  message is about a different dongle. Tap OK and keep going. Never install firmware made for another dongle on your Phantom.
 * **Single Bluetooth host:** Close PhantomLOG before connecting Simos.app.
 * **Automatic sleep:** Enters low-power sleep a few minutes after vehicle shutdown.
 * **Enclosure integrity:** Do not open or rewire the unit; electrical damage from modification is not covered.
@@ -111,8 +115,8 @@ Order directly via the [Ghostwerks website](https://notactuallyblue.github.io/ph
 ## Legal
 
 Volkswagen, Audi, Golf, GTI, Android, Bluetooth, MagSafe, and other names used here belong to their owners. Phantom is not affiliated
-with or endorsed by them. Simos.app is a separate product by its own developer; Phantom works alongside it and is not made, sponsored,
-endorsed, or supported by that developer.
+with or endorsed by them. Simos.app and Simos Tools are separate products by their own developers. They don't make, sponsor, endorse,
+or support Phantom, and Ghostwerks doesn't endorse or support them.
 
 Phantom and PhantomLOG are all rights reserved (`LICENSE`). Third-party components and licenses are listed in
 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), as well as inside the unit and app.
