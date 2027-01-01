@@ -23,11 +23,13 @@ Purpose-built for drivers who want clean gauges and real data—not a cluttered 
 
 ## Make it yours
 
-Swipe between four dedicated layouts—**Cluster**, **Focus**, **Quad**, and **Grid**—and configure each with the channels that matter:
-boost, oil temperature, IAT, knock, and more.
+Swipe between four built-in layouts—**Cluster**, **Focus**, **Quad**, and **Grid**—or design a drag-and-drop **Custom** layout in
+PhantomLOG with up to six gauges arranged how you want. Configure any channel (boost, oil temperature, IAT, knock, and more) and rename
+gauge labels directly on Phantom's touchscreen.
 
-Choose from twelve built-in themes (seven night—led by the signature Ghostwerks palette—and five day, with automatic day/night switching) or design a custom theme in PhantomLOG
-with your own colors and background image.
+Choose from twelve built-in themes (seven night—led by the signature Ghostwerks palette—and five day, with automatic day/night switching)
+or build a custom theme in PhantomLOG with per-element color control (shift lights, needles, bars, numbers, warnings, and menus), a
+background photo, and a custom full-screen startup image.
 
 <p align="center"><img src="img/themes.png" width="820" alt="The twelve built-in themes"></p>
 
@@ -41,14 +43,14 @@ Customize needle styles, dial scales, number fonts, and card borders to match yo
   HSL when your tune supports it, Mode 22 otherwise. No configuration files to load.
 * **Off-screen limit alerts.** Configure custom warning thresholds directly on screen. Knock, coolant, and oil alerts surface in a top
   banner even when those gauges are not on the active page.
-* **Pull-ready telemetry.** Shift lights, boost target indicator, cold-oil redline protection, and a post-pull summary card displaying
-  road-dyno whp, peak boost, knock, and IAT rise.
+* **Pull-ready telemetry.** Shift lights, boost target indicator, cold-oil redline protection, and a post-pull summary card that surfaces
+  right after a pull (and again when you stop) displaying road-dyno whp, peak boost, knock, and IAT rise.
 * **Drive-safe touch lock & Ghost Mode.** Touch input locks automatically while moving (keeping Record and Stop active). Ghost Mode keeps
   the display dark until a warning, high rpm, or a tap wakes it.
-* **Flash through it.** Connect Simos.app or Simos Tools and flash your tune through the same unit you log with. The screen switches to a
-  live flash status while it writes.
+* **Simos.app & Simos Tools pass-through.** Log or flash your tune through Phantom with Simos.app or Simos Tools—with one-tap handoff from
+  PhantomLOG and an automatic live flash-status screen while a tune writes.
 * **Flexible session logging.** Start and stop PhantomLOG from the touchscreen—or configure automatic connection (Android 12+) and
-  automatic pull or every-drive recording—and review peak drive values at shutdown.
+  automatic pull or every-drive recording—with peak drive values shown as soon as the engine stops.
 
 <p align="center"><img src="img/screens.png" width="820" alt="After a pull, the drive summary with the car off, and the flashing screen"></p>
 
@@ -64,7 +66,9 @@ Free companion app for Android. No account or subscription required.
 * Analyzes every pull automatically for knock, boost against target, fuel pressure, lambda, IAT, and wheelspin.
 * Built-in graphing, log comparison, road dyno, and GPS route map directly on your phone.
 * Reads and clears active, stored, and pending ECU and DSG fault codes.
-* Customizes Phantom themes, layouts, and limits, checks for app updates daily, and installs firmware updates over Bluetooth.
+* Customizes Phantom themes (including per-element colors, background photos, and custom startup images), drag-and-drop layouts, and limits,
+  checks for app updates daily, and installs firmware updates over Bluetooth.
+* One-tap handoff to Simos.app or Simos Tools right from the Car tab—releases Bluetooth automatically and reconnects when you return.
 
 PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. Download the signed Android **.apk** from
 [Releases](../../releases/latest) *(PhantomLOG downloads `phantom.bin` firmware updates automatically—you only need the `.apk`)*.
@@ -86,14 +90,15 @@ PhantomLOG is for logging and diagnostics only—it never tunes or flashes your 
 
 ## Important notes
 
-* **Flashing:** Simos.app and Simos Tools do the flashing, and Phantom is the connection to your car. Connect a battery charger, keep the
-  ignition on with the engine off, and leave everything alone until it finishes. Flashing is at your own risk.
-* **Who to ask:** For help with Simos.app or Simos Tools, or with a tune, ask in that app's own Discord. For Phantom, its firmware, or
-  PhantomLOG, ask in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn).
+* **Flashing precautions:** Simos.app and Simos Tools handle flashing while Phantom provides the OBD connection. Connect a battery charger,
+  keep ignition ON (engine OFF), and leave the unit undisturbed until flashing completes. Flashing is at your own risk.
+* **Firmware updates (PhantomLOG only):** Simos Tools may display a firmware update notice (`v1.09`) intended for a different adapter—tap OK
+  to dismiss it. Only install Phantom firmware updates through PhantomLOG; never flash firmware made for another dongle.
+* **Switching apps:** Only one Bluetooth host connects at a time. Use the one-tap Simos.app / Simos Tools handoff on PhantomLOG's Car tab
+  (or the Settings toggle when connecting from another phone or computer).
+* **Support channels:** For Phantom, its firmware, or PhantomLOG, ask in the [Ghostwerks Discord](https://discord.gg/29geAu5vHn). For
+  Simos.app, Simos Tools, or tuning questions, ask in those apps' own support channels.
 * **Bluetooth pairing:** No PIN required. The unit accepts new connections briefly after startup or a screen tap.
-* **Firmware updates come from PhantomLOG only.** Simos Tools may say your firmware is out of date and point you to v1.09. That
-  message is about a different dongle. Tap OK and keep going. Never install firmware made for another dongle on your Phantom.
-* **Single Bluetooth host:** Close PhantomLOG before connecting Simos.app.
 * **Automatic sleep:** Enters low-power sleep a few minutes after vehicle shutdown.
 * **Enclosure integrity:** Do not open or rewire the unit; electrical damage from modification is not covered.
 * **Safety:** Configure while parked, keep your eyes on the road, and always rely on factory warning indicators first.
