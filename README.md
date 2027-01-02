@@ -63,11 +63,14 @@ Free companion app for Android. No account or subscription required.
 * Logs ECU and DSG data together into standard Simos.app-compatible CSV files.
 * Connects automatically when you start the car (Android 12 or newer; one-time setup in Settings).
 * Flexible recording modes: log manually from Phantom or your phone, save every pull automatically, or record every drive.
+* Auto-deletes old logs by number, by age, or both, if you turn it on. Logs with a note are always kept.
 * Analyzes every pull automatically for knock, boost against target, fuel pressure, lambda, IAT, and wheelspin.
 * Built-in graphing, log comparison, road dyno, and GPS route map directly on your phone.
 * Reads and clears active, stored, and pending ECU and DSG fault codes.
 * Customizes Phantom themes (including per-element colors, background photos, and custom startup images), drag-and-drop layouts, and limits,
   checks for app updates daily, and installs firmware updates over Bluetooth.
+* Asks before it sends a problem report after a crash or a cut-off update or flash, and lets you read it first
+  ([Privacy](https://notactuallyblue.github.io/privacy/)).
 * One-tap handoff to Simos.app or Simos Tools right from the Car tab—releases Bluetooth automatically and reconnects when you return.
 
 PhantomLOG is for logging and diagnostics only—it never tunes or flashes your vehicle. Download the signed Android **.apk** from
@@ -75,8 +78,9 @@ PhantomLOG is for logging and diagnostics only—it never tunes or flashes your 
 
 ## System requirements
 
-* **Simos 18 vehicles (full HSL & Mode 22):** Mk7 and Mk7.5 GTI, Golf R, GLI, Audi A3 and S3, and Simos 18.1 / 18.6 / 18.10 platforms.
+* **Simos 18 vehicles (Mode 22, and HSL with a tune that supports it):** Mk7 and Mk7.5 GTI, Golf R, GLI, Audi A3 and S3, and Simos 18.1 / 18.6 / 18.10 platforms.
   **Mk8 (Simos 19)** is supported over Mode 22. Non-Simos vehicles may display standard OBD2 parameters only.
+  [Look up your ECU or DSG version](https://notactuallyblue.github.io/supported/).
 * **Companion phone:** Android 8 or newer (64-bit); automatic connection requires Android 12 or newer. iOS is not supported yet.
 * **Mounting:** Integrated rear magnetic ring fits standard MagSafe car mounts (mount sold separately;
   [recommended mount](https://www.amazon.com/dp/B0GHY6D5B2), not affiliated).
